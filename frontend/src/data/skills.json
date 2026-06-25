@@ -1,0 +1,32 @@
+[
+  {
+    "name": "React",
+    "icon": "R",
+    "level": "Advanced",
+    "category": "Frontend"
+  },
+  {
+    "name": "Spring Boot",
+    "icon": "SB",
+    "level": "Intermediate",
+    "category": "Backend"
+  },
+  {
+    "name": "Java",
+    "icon": "J",
+    "level": "Advanced",
+    "category": "Backend"
+  },
+  {
+    "name": "MySQL",
+    "icon": "DB",
+    "level": "Intermediate",
+    "category": "Database"
+  },
+  {
+    "name": "Git",
+    "icon": "G",
+    "level": "Advanced",
+    "category": "Tools"
+  }
+]

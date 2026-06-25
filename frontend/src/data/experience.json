@@ -1,0 +1,16 @@
+[
+  {
+    "company": "Company Name",
+    "designation": "Software Developer Intern",
+    "duration": "Jan 2026 - Present",
+    "location": "Remote",
+    "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
+    "description": "Add your role summary, responsibilities, and measurable outcomes here.",
+    "certificateUrl": "#",
+    "highlights": [
+      "Built production-ready UI components.",
+      "Integrated REST APIs with frontend workflows.",
+      "Improved application performance and maintainability."
+    ]
+  }
+]
